@@ -1,0 +1,1 @@
+https://www.airpair.com/angularjs/posts/build-a-real-time-hybrid-app-with-ionic-firebase
