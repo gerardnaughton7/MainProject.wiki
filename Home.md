@@ -7,8 +7,8 @@ Unibooks is a App created for my final year Project. My Name is Gerard Naughton 
 ##The App
 The App i have created is called UniBooks. Its a App which allows college/university students to post ads to sell/trade old textbooks to other students. I thought it would be handy way for Students find the book they required and also a quick way for Students to make some quick money. 
 
-##Technology
-###Apache Cordova
+## Technology
+### Apache Cordova
 I will be using Apache Cordova to Manage the packaging of my HTML5 App as a native App. The Apache Cordova Packaging will allow me run on Android, IOS and othe platforms.
 
  
