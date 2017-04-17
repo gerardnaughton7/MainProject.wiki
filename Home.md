@@ -12,7 +12,9 @@ I decided to create a simple easy to use app using ionic 2. I have had some prev
 ## Functionality and Screen Shots
 
 The App layout is a ionic tabs layout. It has 3 main tabs shown on the bottom of the screen. The home page (books) displays the list of books available. Then their is a Creat Ad page which can be used when the user is logged in and finally a about page which describes the app. 
+
 Apart from the 3 tabs options their is a menu button on the top left corner of the 3 main pages. The menu page consists of links to the login page, signin page and depending if logged in or not the my ads page and a logout button at the bottom. 
+
 In the Books page if any book on the list is clicked it will bring you to the book details page. Where it will display the title, author, seller, book description and contact info.
 
 ## Technology
