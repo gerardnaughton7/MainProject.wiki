@@ -2,7 +2,8 @@
 ***
  
 ## Introduction
-Unibooks is a App created for my final year Project. My Name is Gerard Naughton and im a Third Year Computer Software and Development Student at [GMIT](https://en.wikipedia.org/wiki/Galway-Mayo_Institute_of_Technology) in [Galway](https://en.wikipedia.org/wiki/Galway) [Ireland](https://en.wikipedia.org/wiki/Ireland). ![GMIT](http://www.galwaydailynews.com/wp-content/uploads/2014/06/gmit.jpg)
+Unibooks is a App created for my final year Project. My Name is Gerard Naughton and im a Third Year Computer Software and Development Student at [GMIT](https://en.wikipedia.org/wiki/Galway-Mayo_Institute_of_Technology) in [Galway](https://en.wikipedia.org/wiki/Galway) [Ireland](https://en.wikipedia.org/wiki/Ireland).      
+![GMIT](http://www.galwaydailynews.com/wp-content/uploads/2014/06/gmit.jpg)
 
 ## Project Criteria
 
@@ -36,15 +37,26 @@ The App Functionality includes.
 ### App Layout with Screenshots
 
 The App layout is a ionic tabs layout. It has 3 main tabs shown on the bottom of the screen. The home page (books) displays the list of books available. Then their is a Create Ad page which can be used when the user is logged in and finally a about page which describes the app. 
-///images here
+
+Books Page | Create Ad Page | About Page
+-----------|----------------|-----------
+![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/CreateAd.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/about.PNG)
+
+
 Apart from the 3 tabs options their is a menu button on the top left corner of the 3 main pages. The menu page consists of links to the login page, signin page and depending if logged in or not the my ads page and a logout button at the bottom. 
-//images here
+
+Menu Page(not Logged in) | Menu Page(Logged in)
+-------------------------|---------------------
+![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/menu.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/menuLoggedIn.PNG)|
 
 In the Books page if any book on the list is clicked it will bring you to the book details page. Where it will display the title, author, seller, book description and contact info.
-//images here
 
 In the my ads page you can view your own created ads and click on them to navigate to their details. In here you can delete your ad if finished with it.
-//images
+
+Book Details Page | My Ads Details Page | My Ads Page
+------------------|---------------------|------------
+![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAdsDetails.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAds.PNG)
+
 
 
  
