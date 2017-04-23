@@ -16,9 +16,9 @@ Main criteria for the project was create a application of your choice. You can c
 Using this criteria of a created my App.
  
 ## The App
-The App I have created is called UniBooks. Its a App which allows college/university students to post ads to sell/trade old textbooks to other students. I thought it would be handy way for Students to find the book they require and also a quick way for Students to make some money from old textbooks. 
+The App I have created is called UniBooks. Its a App which allows college/university students to view ads for textbooks and give them the sellers contact info and to post ads to sell/trade old textbooks to other students. I thought it would be handy way for Students to find the book they require and also a quick way for Students to make some money from old textbooks. 
 
-I decided to create a simple easy to use app using ionic 2. I have had some previous experience using ionic 1 and liked it and was looking forward to seeing the improvements made. For my database I am using mlab as my database for my app. Ionic 2 and mlad are really well suited and easy to set up, so it was a easy choice. 
+I decided to create a simple easy to use app using ionic 2 and mLab(mongo db). I have had some previous experience using ionic 1 and liked it and was looking forward to seeing the improvements made. For my database I am using mlab as my database for my app. Ionic 2 and mlab are really well suited and easy to set up, so it was a easy choice. 
 
 ## Functionality and App Layout with Screen Shots
 
