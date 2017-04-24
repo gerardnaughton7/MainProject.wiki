@@ -3,7 +3,7 @@
 
 ## [Contents](#contents)
 [Project Criteria](#criteria)  
-[The App](#appj)  
+[The App](#app)  
 [The App Features and App Layout](#appFeaturesLayout) 
  
 ## Introduction  <a name = "intro"></a>
