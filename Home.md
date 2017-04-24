@@ -1,11 +1,16 @@
 # Welcome to the UniBooks Wiki! 
 ***
+
+## [Contents](#contents)
+[Project Criteria](#criteria)  
+[The App](#appj)  
+[The App Features and App Layout](#appFeaturesLayout) 
  
-## Introduction
+## Introduction  <a name = "intro"></a>
 Unibooks is a App created for my final year Project. My Name is Gerard Naughton and im a Third Year Computer Software and Development Student at [GMIT](https://en.wikipedia.org/wiki/Galway-Mayo_Institute_of_Technology) in [Galway](https://en.wikipedia.org/wiki/Galway) [Ireland](https://en.wikipedia.org/wiki/Ireland).      
 ![GMIT](http://www.galwaydailynews.com/wp-content/uploads/2014/06/gmit.jpg)
 
-## Project Criteria
+## Project Criteria <a name = "criteria"></a>
 
 Main criteria for the project was create a application of your choice. You can choose any language or software needed to create your application.
 * Design approach for Application
@@ -16,16 +21,20 @@ Main criteria for the project was create a application of your choice. You can c
 
 Using this criteria of a created my App.
  
-## The App
+[Top](#contents)
+
+## The App <a name = "app"></a>
 The App I have created is called UniBooks. Its a App which allows college/university students to view ads for textbooks and give them the sellers contact info and to post ads to sell/trade old textbooks to other students. I thought it would be handy way for Students to find the book they require and also a quick way for Students to make some money from old textbooks. 
 
 I decided to create a simple easy to use app using ionic 2 and mLab(mongo db). I have had some previous experience using ionic 1 and liked it and was looking forward to seeing the improvements made. For my database I am using mlab as my database for my app. Ionic 2 and mlab are really well suited and easy to set up, so it was a easy choice. 
 
-## Functionality and App Layout with Screen Shots
+[Top](#contents)
 
-### Functionality
+## App Features and App Layout with Screen Shots <a name = "appFeaturesLayout"></a>
 
-The App Functionality includes.
+### App Features
+
+The App Features includes.
 
 * Ability to scroll through the book list and view their details if selected.
 * To become a new user through the sign in feature
@@ -56,6 +65,8 @@ In the my ads page you can view your own created ads and click on them to naviga
 Book Details Page | My Ads Details Page | My Ads Page
 ------------------|---------------------|------------
 ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAdsDetails.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAds.PNG)
+
+[Top](#contents)
 
 
 
