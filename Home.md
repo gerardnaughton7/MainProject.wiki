@@ -28,6 +28,8 @@ The App I have created is called UniBooks. Its a App which allows college/univer
 
 I decided to create a simple easy to use app using ionic 2 and mLab(mongo db). I have had some previous experience using ionic 1 and liked it and was looking forward to seeing the improvements made. For my database I am using mlab as my database for my app. Ionic 2 and mlab are really well suited and easy to set up, so it was a easy choice. 
 
+To try out the app on your android phone download the link on my main [page](https://github.com/gerardnaughton7/MainProject).
+
 [Top](#contents)
 
 ## App Features and App Layout with Screen Shots <a name = "appFeaturesLayout"></a>
