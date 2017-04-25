@@ -68,6 +68,10 @@ Book Details Page | My Ads Details Page | My Ads Page
 ------------------|---------------------|------------
 ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAdsDetails.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAds.PNG)
 
+### Here is a quick demo of my App
+
+[![IMAGE ALT TEXT HERE](https://github.com/gerardnaughton7/MainProject/blob/master/Images/Demo.PNG)](https://www.youtube.com/watch?v=i2dTv00f4Xw&feature=youtu.be&hd=1)
+
 [Top](#contents)
 
 
