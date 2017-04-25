@@ -70,7 +70,7 @@ Book Details Page | My Ads Details Page | My Ads Page
 
 ### Here is a quick demo of my App
 
-[![IMAGE ALT TEXT HERE](https://github.com/gerardnaughton7/MainProject/blob/master/Images/Demo.PNG)](https://www.youtube.com/watch?v=i2dTv00f4Xw&feature=youtu.be&hd=1)
+[![IMAGE ALT TEXT HERE](https://github.com/gerardnaughton7/MainProject/blob/master/Images/Demo.PNG)](https://youtu.be/SB_66RmI90c)
 
 [Top](#contents)
 
