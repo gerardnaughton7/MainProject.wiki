@@ -62,11 +62,11 @@ Menu Page(not Logged in) | Menu Page(Logged in)
 
 In the Books page if any book on the list is clicked it will bring you to the book details page. Where it will display the title, author, seller, book description and contact info.
 
-In the my ads page you can view your own created ads and click on them to navigate to their details. In here you can delete your ad if finished with it.
+In the my ads page you can view your own created ads and click on them to navigate to their details. In here you can delete your ad if finished with it. Also there is a update button on the my ads page. This will bring you to the update ad page and allow you to change your details.
 
-Book Details Page | My Ads Details Page | My Ads Page
-------------------|---------------------|------------
-![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAdsDetails.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAds.PNG)
+Book Details Page | My Ads Details Page | My Ads Page | Update Ad Page
+------------------|---------------------|-------------|---------------
+![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/BookDetails.PNG)|![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAdsDetails.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/myAds.PNG)| ![alt text](https://github.com/gerardnaughton7/MainProject/blob/master/Images/updateAdPage.PNG)
 
 ### Here is a quick demo of my App
 
