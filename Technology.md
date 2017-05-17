@@ -39,7 +39,7 @@ AngularJs is one of the most powerful and popular Javascript Frameworks availabl
 * Data Binding
 * Dom control structures
 * Support for forms and validation
-* Attaching new behaviours to dom elemnents
+* Attaching new behaviours to dom elements
 * Grouping of Html into reusble components
 
 These directive make the developers life alot easier and it is easy to see why angular 2 is so popular.
@@ -54,6 +54,6 @@ In short Apache Cordova allows us to create a app without having to worry about 
 ### Nodejs
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/2000px-Node.js_logo.svg.png)
 
-Node.js is a platform built on Chrome's JavaScript runtime for easily building fast and scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices such as mobiles.
+Node.js is a platform built on Chrome's JavaScript runtime engine for easily building fast and scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices such as mobiles.
 
 
