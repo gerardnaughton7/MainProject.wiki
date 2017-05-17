@@ -38,6 +38,5 @@ I hope in the future to add features such as:
 
 * Forgot password and reset capabilities.
 * Too add camera functionality to post images of books being sold.
-* Ability to edit existing ads.
 
 [Top](#contents)
