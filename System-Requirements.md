@@ -8,9 +8,9 @@ To install ionic 2 we must first install nodejs, npm and Apache cordova.
 
 ### Nodejs
 
-To install the Nodejs visit their downloads website [Here](https://nodejs.org/en/download/) and choose the installer for you operating system. After downloading the installer follow the install guide and accept the terms and conditions.
+To install the Nodejs visit their downloads website [Here](https://nodejs.org/en/download/) and choose the installer for your operating system. After downloading the installer follow the install guide and accept the terms and conditions.
 
-After install is complete test to see nodejs is on your computer.
+After install is complete test to see if nodejs is on your computer.
 Open up the command prompt and enter the following command:
 ```
 // for windows
@@ -23,7 +23,7 @@ This should return the version of nodejs running.
 
 ### NPM
 
-Luckily NodeJs is comes with NPM. All we do here is test that it is properly installed by doing a similar command on the command prompt:
+Luckily NodeJs comes with NPM. All we do here is test that it is properly installed by doing a similar command on the command prompt:
 ```
 // for windows
 npm -v
@@ -42,7 +42,7 @@ npm install -g cordova
 //for MAC/IOS
 sudo npm install -g cordova
 ```
-You hould now have Apache cordova on your machine
+You should now have Apache cordova on your machine
 
 ### Ionic 2
 Finally we download ionic and we do it the same way we did Apache Cordova.   
